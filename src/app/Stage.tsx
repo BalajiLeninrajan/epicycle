@@ -198,7 +198,7 @@ function Formula() {
 
 function DropZone(props: { dragging: boolean }) {
   return (
-    <div class={props.dragging ? 'fd-dropzone cn-edge-dashed cn-r-card cn-engaged' : 'fd-dropzone cn-edge-dashed cn-r-card'}>
+    <div class={props.dragging ? 'fd-dropzone cn-r-card is-over' : 'fd-dropzone cn-r-card'}>
       <div class="empty-state is-fill">
         <UploadIcon />
         <strong>Drop an image or SVG</strong>
